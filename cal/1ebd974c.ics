@@ -26,8 +26,8 @@ DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T210000
 SUMMARY:Paula Poundstone
 LOCATION:Paramount Theatre\, Rutland\, VT
-DESCRIPTION:End time not listed. Listed as: 7:00 pm (doors 6)\nMore infor
- mation: https://ci.ovationtix.com/36265/performance/11852447
-URL:https://ci.ovationtix.com/36265/performance/11852447
+DESCRIPTION:End time not listed.\nMore information: https://paramountvt.o
+ rg/event/paula-poundstone-4/
+URL:https://paramountvt.org/event/paula-poundstone-4/
 END:VEVENT
 END:VCALENDAR

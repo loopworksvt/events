@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:673a50d8@events
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Metropolis (1927)
+LOCATION:52nd Annual Sci-Fi Marathon\, Case Western Reserve University Fi
+ lm Society\, 10900 Euclid Ave.\, Cleveland\, Ohio\, VT
+DESCRIPTION:More information: https://silentfilmlivemusic.blogspot.com/p/
+ upcoming-silent-film-screenings.html
+URL:https://silentfilmlivemusic.blogspot.com/p/upcoming-silent-film-scree
+ nings.html
+END:VEVENT
+END:VCALENDAR

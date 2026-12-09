@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6d180a73@events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Rutland Youth Theatre Presents: Trolls\, Jr.
+LOCATION:Paramount Theatre\, Rutland\, VT
+DESCRIPTION:Time listed as: Fri 7 pm\; Sat 2 pm & 7 pm\nMore information:
+  https://paramountvt.org/event/rutland-youth-theatre-presents-trolls-jr/
+URL:https://paramountvt.org/event/rutland-youth-theatre-presents-trolls-j
+ r/
+END:VEVENT
+END:VCALENDAR

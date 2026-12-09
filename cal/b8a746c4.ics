@@ -26,10 +26,8 @@ DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T220000
 SUMMARY:Kitchen Dwellers
 LOCATION:Higher Ground\, South Burlington\, VT
-DESCRIPTION:End time not listed. Listed as: doors 7:30 pm\, show 8 pm\nMo
- re information: https://wl.seetickets.us/event/kitchen-dwellers/701725?a
- fflky=HigherGround
-URL:https://wl.seetickets.us/event/kitchen-dwellers/701725?afflky=HigherG
- round
+DESCRIPTION:End time not listed.\nMore information: https://highergroundm
+ usic.com/events/kitchen-dwellers-4/
+URL:https://highergroundmusic.com/events/kitchen-dwellers-4/
 END:VEVENT
 END:VCALENDAR

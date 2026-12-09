@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:782fac5e@events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year’s Eve Dinner & Dance
+LOCATION:West Rutland American Legion Post 87\, VT
+DESCRIPTION:Time listed as: 6 pm-midnight\nMore information: https://www.
+ vermontpublic.org/vermont-events-calendar/event/new-years-eve-dinner-amp
+ -dance-03-11-2026-14-49-03
+URL:https://www.vermontpublic.org/vermont-events-calendar/event/new-years
+ -eve-dinner-amp-dance-03-11-2026-14-49-03
+END:VEVENT
+END:VCALENDAR

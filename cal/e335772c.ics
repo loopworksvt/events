@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e335772c@events
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Trap Day: Premiere Production
+LOCATION:The Off Center for the Dramatic Arts\, Burlington\, VT
+DESCRIPTION:Time listed as: sunday: 02:00 pm - 04:00 pm friday: 07:30 pm 
+ - 09:00 pm saturday: 07:30 pm - 09:00 pm\nMore information: https://www.
+ vermontpublic.org/vermont-events-calendar/event/trap-day-premiere-produc
+ tion-23-11-2026-11-21-56
+URL:https://www.vermontpublic.org/vermont-events-calendar/event/trap-day-
+ premiere-production-23-11-2026-11-21-56
+END:VEVENT
+END:VCALENDAR

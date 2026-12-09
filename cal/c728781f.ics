@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c728781f@events
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Werwulf
+LOCATION:Savoy Theater\, Montpelier\, VT
+DESCRIPTION:More information: https://savoytheater.com/movies/werwulf/
+URL:https://savoytheater.com/movies/werwulf/
+END:VEVENT
+END:VCALENDAR

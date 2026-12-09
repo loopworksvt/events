@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8b2d8a28@events
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:The Debut
+LOCATION:Savoy Theater\, Montpelier\, VT
+DESCRIPTION:More information: https://savoytheater.com/movies/the-debut/
+URL:https://savoytheater.com/movies/the-debut/
+END:VEVENT
+END:VCALENDAR

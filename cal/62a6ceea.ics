@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:62a6ceea@events
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Comedian Bob Marley 2027
+LOCATION:Barre Opera House\, Barre\, VT
+DESCRIPTION:Time listed as: 5:30 pm & 8:00 pm\nMore information: https://
+ barreoperahouse.org/comedian-bob-marley-2027.html
+URL:https://barreoperahouse.org/comedian-bob-marley-2027.html
+END:VEVENT
+END:VCALENDAR

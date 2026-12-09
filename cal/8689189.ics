@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8689189@events
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Hexed
+LOCATION:Middlebury Marquis Theatre\, 65 Main Street\, Middlebury\, VT
+DESCRIPTION:Time listed as: Wed 12/9 2:30\, 5:30\; Thurs 12/10 1:00\, 6:0
+ 0 (last screening)\nMore information: https://www.middleburymarquis.com/
+URL:https://www.middleburymarquis.com/
+END:VEVENT
+END:VCALENDAR

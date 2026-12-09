@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dc3283f6@events
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:The Kid Brother (1927)
+LOCATION:Cinematheque at the Cleveland Institute of Art\, 11610 Euclid Av
+ e.\, Cleveland\, Ohio\, VT
+DESCRIPTION:More information: https://silentfilmlivemusic.blogspot.com/p/
+ upcoming-silent-film-screenings.html
+URL:https://silentfilmlivemusic.blogspot.com/p/upcoming-silent-film-scree
+ nings.html
+END:VEVENT
+END:VCALENDAR

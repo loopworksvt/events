@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e4a0289d@events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:BTV Winter Market
+LOCATION:Contois Auditorium\, 149 Church Street\, Burlington\, VT
+DESCRIPTION:Time listed as: Dec 11 4 pm - 8 pm\; Dec 12 11 am - 5 pm\nMor
+ e information: https://www.burlingtoncityarts.org/event/btv-winter-marke
+ t-5
+URL:https://www.burlingtoncityarts.org/event/btv-winter-market-5
+END:VEVENT
+END:VCALENDAR

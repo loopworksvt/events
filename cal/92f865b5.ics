@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:92f865b5@events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Wicker
+LOCATION:Catamount Arts Center\, St. Johnsbury\, VT
+DESCRIPTION:Time listed as: Wed-Sat 7:00 pm\; Sat 5:00 pm\; Sun & Wed 1:3
+ 0 pm\nMore information: https://www.catamountarts.org/show/details/wicke
+ r/
+URL:https://www.catamountarts.org/show/details/wicker/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:516fc383@events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Focker-in-Law
+LOCATION:Middlebury Marquis Theatre\, 65 Main Street\, Middlebury\, VT
+DESCRIPTION:Time listed as: Fri 12/11 3:15\, 6:00\; Sat 12/12 12:30\, 3:1
+ 5\, 6:00\; Sun 12/13 2:30\; Wed 12/16 6:00\; Thu 12/17 1:30\, 6:00 (last
+  screening)\nMore information: https://www.middleburymarquis.com/
+URL:https://www.middleburymarquis.com/
+END:VEVENT
+END:VCALENDAR

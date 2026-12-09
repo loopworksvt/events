@@ -9,8 +9,8 @@ DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:American Red Cross Blood Drive
 LOCATION:Killington Grand Hotel\, Killington\, VT
-DESCRIPTION:Time listed as: not stated\nMore information: https://killing
- ton.com/american-red-cross-blood-drive
-URL:https://killington.com/american-red-cross-blood-drive
+DESCRIPTION:More information: https://killington.com/american-red-cross-b
+ lood-drive?i=0&c=20270118
+URL:https://killington.com/american-red-cross-blood-drive?i=0&c=20270118
 END:VEVENT
 END:VCALENDAR

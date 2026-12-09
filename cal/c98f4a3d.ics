@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c98f4a3d@events
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Big Wave Sessions
+LOCATION:Snowshed Pub\, Killington\, VT
+DESCRIPTION:More information: https://killington.com/big-wave-sessions?i=
+ 0&c=20270206
+URL:https://killington.com/big-wave-sessions?i=0&c=20270206
+END:VEVENT
+END:VCALENDAR

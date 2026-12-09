@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:34cc1fc9@events
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Subaru WinterFest
+LOCATION:K-1 Base Area\, Killington\, VT
+DESCRIPTION:More information: https://killington.com/subaru-winterfest?i=
+ 0&c=20270205&e=20270207
+URL:https://killington.com/subaru-winterfest?i=0&c=20270205&e=20270207
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:95c7b24e@events
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:La Bola Negra
+LOCATION:Catamount Arts Center\, St. Johnsbury\, VT
+DESCRIPTION:Time listed as: Fri Dec 18 7:00 pm\; Sat 4:00 & 7:00 pm\; Wed
+  1:30 & 7:00 pm (Dec 30 1:30 only)\; Sun 1:30 pm\nMore information: http
+ s://www.catamountarts.org/show/details/la-bola-negra/
+URL:https://www.catamountarts.org/show/details/la-bola-negra/
+END:VEVENT
+END:VCALENDAR

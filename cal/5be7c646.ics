@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5be7c646@events
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Recycled Percussion
+LOCATION:Paramount Theatre\, Rutland\, VT
+DESCRIPTION:Time listed as: 3 pm & 7 pm\nMore information: https://paramo
+ untvt.org/event/recycled-percussion-2/
+URL:https://paramountvt.org/event/recycled-percussion-2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a5bc3bb2@events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Middlebury Marquis Theatre\, 65 Main Street\, Middlebury\, VT
+DESCRIPTION:Time listed as: Wed 12/9 2:00\, 6:00\; Thu 12/10 1:30\, 5:30\
+ ; Fri 12/11 1:30\, 5:30\; Sat 12/12 1:00\, 5:30\; Sun 12/13 1:45\; Wed 1
+ 2/16 2:00\; Thu 12/17 1:00\, 5:30 (closed Mon-Tue)\nMore information: ht
+ tps://www.middleburymarquis.com/
+URL:https://www.middleburymarquis.com/
+END:VEVENT
+END:VCALENDAR

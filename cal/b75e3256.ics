@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Events//Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b75e3256@events
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Green Mountain Club Hike/Snowshoe
+LOCATION:Water Tower Trails\, Ripton\, VT
+DESCRIPTION:Time listed as: time TBA\nMore information: https://www.addis
+ onindependent.com/calendar/
+URL:https://www.addisonindependent.com/calendar/
+END:VEVENT
+END:VCALENDAR
