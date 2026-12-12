@@ -178,4 +178,37 @@ footer ul{columns:2 260px;padding-left:18px}
 .where [hidden]{display:none!important}
 @media (max-width:520px){.fopts,#radPills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}.fopts .chip,#radPills .chip{min-width:0;padding:2px 2px;font-size:.74rem;line-height:1.25;white-space:normal;display:flex;align-items:center;justify-content:center}
 .ev{flex-direction:column}.pic{flex:none;width:100%;height:170px}}
-</style></head><body><main><div class="nav"><nav class="small" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Events</a></li><li aria-current="page">Page not found</li></ol></nav><button id="theme" type="button">Light / dark</button></div><h1>Page not found</h1><p><a href="index.html">See what's on</a>.</p></main><script>(function(){var r=document.documentElement,b=document.getElementById('theme');try{var t=localStorage.getItem('events-theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t);}catch(e){}if(b)b.addEventListener('click',function(){var c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('events-theme',n);}catch(e){}});})();</script></body></html>
+</style><style>.hn{position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;box-shadow:0 2px 6px rgba(10,25,20,.22),0 6px 18px rgba(10,25,20,.16)}.hn[hidden]{display:none}.hn button{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--accent);cursor:pointer;touch-action:manipulation}.hn button+button{border-left:1px solid var(--line)}.hn svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}.hn button:disabled{cursor:default}.hn button:disabled svg{opacity:.32}.hn button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}html.has-hn main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}@media print{.hn{display:none}}</style></head><body><main><div class="nav"><nav class="small" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Events</a></li><li aria-current="page">Page not found</li></ol></nav><button id="theme" type="button">Light / dark</button></div><h1>Page not found</h1><p><a href="index.html">See what's on</a>.</p></main><script>(function(){var r=document.documentElement,b=document.getElementById('theme');try{var t=localStorage.getItem('events-theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t);}catch(e){}if(b)b.addEventListener('click',function(){var c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('events-theme',n);}catch(e){}});})();</script><script>(function(){
+var w=window,d=document,H=w.history,s;
+if(!(navigator.standalone||w.matchMedia('(display-mode: standalone)').matches))return;
+try{s=w.sessionStorage;s.getItem('hn-now');}catch(e){return;}
+function num(k){var v=parseInt(s.getItem(k),10);return isNaN(v)?null:v;}
+function put(k,v){try{s.setItem(k,v);}catch(e){}}
+function keep(o){try{H.replaceState(Object.assign({},H.state,o),'');}catch(e){}}
+var now=0,timer=0;
+function place(){                                     /* where this page sits in the app's history */
+ var st=H.state||{},cur=num('hn-now');
+ if(typeof st.hn==='number')now=st.hn;
+ else{now=cur===null?0:s.getItem('hn-up')?cur:cur+1;if(cur===null||!s.getItem('hn-up'))put('hn-max',now);keep({hn:now});}
+ s.removeItem('hn-up');put('hn-now',now);if((num('hn-max')||0)<now)put('hn-max',now);
+}
+var crumbs=d.querySelectorAll('.nav>span:first-child a[href],.crumbs a[href]'),up=crumbs.length?crumbs[crumbs.length-1].href:'';
+function goUp(){if(!up)return;put('hn-up',1);w.location.replace(up);}
+function btn(label,path,act){var b=d.createElement('button');b.type='button';b.setAttribute('aria-label',label);
+ b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>';b.addEventListener('click',act);return b;}
+var back=btn('Back','M20 12H5M11 5.5L4.5 12l6.5 6.5',function(){
+ if(now<1)return goUp();
+ clearTimeout(timer);timer=setTimeout(goUp,3000);H.back();});    /* nothing happened: go up instead of leaving the reader stuck */
+var fwd=btn('Forward','M4 12h15M13 5.5l6.5 6.5-6.5 6.5',function(){H.forward();});
+var nav=d.createElement('nav');nav.className='hn';nav.setAttribute('aria-label','Back and forward');nav.appendChild(back);nav.appendChild(fwd);
+function draw(){back.disabled=now<1&&!up;fwd.disabled=now>=(num('hn-max')||0);nav.hidden=back.disabled&&fwd.disabled;
+ d.documentElement.classList.toggle('has-hn',!nav.hidden);}
+function again(){clearTimeout(timer);place();draw();}
+var seen=H.state&&typeof H.state.hn==='number',y=seen&&H.state.hy||0;
+place();d.body.appendChild(nav);draw();
+w.addEventListener('pagehide',function(){clearTimeout(timer);keep({hy:w.pageYOffset});});
+w.addEventListener('pageshow',function(e){if(e.persisted)again();});
+w.addEventListener('popstate',again);
+/* the browser restores the scroll itself; this only helps when it ended up at the top */
+w.addEventListener('load',function(){if(y>50&&w.pageYOffset<10&&!w.location.hash)w.scrollTo(0,y);});
+})();</script></body></html>
