@@ -21,6 +21,10 @@ h1{font-size:1.9rem;line-height:1.2;margin:6px 0 2px}
 #fbtn{position:relative}.bbub{position:absolute;top:-6px;right:-8px;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:var(--bg);font-size:.7rem;font-weight:600;line-height:18px;text-align:center;padding:0 5px;box-sizing:border-box;pointer-events:none}.bbub[hidden]{display:none}
 .ibtn{flex:none;width:44px;height:44px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
 .ibtn svg{width:22px;height:22px}
+/* the filled half of the light and dark switch swaps sides */
+:root[data-theme="dark"] #theme .half{transform:rotate(180deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #theme .half{transform:rotate(180deg)}}
+#theme .half{transform-origin:12px 12px}
 .ibtn.on,.ibtn[aria-expanded="true"]{background:var(--accent-bg);color:var(--accent);border-color:var(--accent)}
 .sbox{margin-top:8px}.sbox[hidden]{display:none}
 .sbox input{width:100%;box-sizing:border-box;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text)}
@@ -200,7 +204,7 @@ $('allOn').addEventListener('click',function(){off=[];save();sm('All sources are
 $('allOff').addEventListener('click',function(){off=sids.slice();save();sm('All sources are off.');});
 sync();
 })();
-</script></main><script>(function(){var r=document.documentElement,b=document.getElementById('theme');try{var t=localStorage.getItem('events-theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t);}catch(e){}if(b)b.addEventListener('click',function(){var c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('events-theme',n);}catch(e){}});})();</script><script>(function(){
+</script></main><script>(function(){var r=document.documentElement,b=document.getElementById('theme');function set(){try{var t=localStorage.getItem('events-theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t);}catch(e){}}set();window.addEventListener('pageshow',function(e){if(e.persisted)set();});if(b)b.addEventListener('click',function(){var c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('events-theme',n);}catch(e){}});})();</script><script>(function(){
 var w=window,d=document,H=w.history,s;
 if(!(navigator.standalone||w.matchMedia('(display-mode: standalone)').matches))return;
 try{s=w.sessionStorage;s.getItem('hn-now');}catch(e){return;}
