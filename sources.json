@@ -11,7 +11,7 @@
     "theater"
    ],
    "url": "https://addisonarts.org/event/",
-   "events": 10
+   "events": 7
   },
   {
    "id": "addisonindependent",
@@ -24,7 +24,7 @@
     "talks"
    ],
    "url": "https://www.addisonindependent.com/calendar/",
-   "events": 66
+   "events": 32
   },
   {
    "id": "aleshire",
@@ -58,7 +58,7 @@
     "theater"
    ],
    "url": "https://barreoperahouse.org/shows/",
-   "events": 6
+   "events": 5
   },
   {
    "id": "blueberry",
@@ -80,7 +80,7 @@
     "community"
    ],
    "url": "https://brandon.org/events-and-happenings/",
-   "events": 7
+   "events": 0
   },
   {
    "id": "artistsguild",
@@ -124,7 +124,7 @@
     "talks"
    ],
    "url": "https://www.burlingtoncityarts.org/events",
-   "events": 11
+   "events": 10
   },
   {
    "id": "burnham",
@@ -146,7 +146,7 @@
     "arts"
    ],
    "url": "https://www.catamountarts.org/shows-and-events/",
-   "events": 34
+   "events": 28
   },
   {
    "id": "chaffee",
@@ -157,7 +157,7 @@
     "classes"
    ],
    "url": "https://www.chaffeeartcenter.org/calendar-of-events/",
-   "events": 7
+   "events": 6
   },
   {
    "id": "cvuus",
@@ -169,7 +169,7 @@
     "talks"
    ],
    "url": "https://calendar.google.com/calendar/ical/cvuusoffice%40gmail.com/public/basic.ics",
-   "events": 3
+   "events": 2
   },
   {
    "id": "chandler",
@@ -182,7 +182,7 @@
     "comedy"
    ],
    "url": "https://www.chandler-arts.org",
-   "events": 7
+   "events": 5
   },
   {
    "id": "sheldon",
@@ -193,7 +193,7 @@
     "social"
    ],
    "url": "https://henrysheldonmuseum.org/events/",
-   "events": 3
+   "events": 2
   },
   {
    "id": "higherground",
@@ -203,7 +203,7 @@
     "music"
    ],
    "url": "https://highergroundmusic.com/calendar/",
-   "events": 23
+   "events": 20
   },
   {
    "id": "ilsley",
@@ -237,7 +237,7 @@
     "social"
    ],
    "url": "https://www.lincolnpeakvineyard.com/events",
-   "events": 4
+   "events": 3
   },
   {
    "id": "lostnation",
@@ -270,7 +270,7 @@
     "talks"
    ],
    "url": "https://www.middlebury.edu/events",
-   "events": 26
+   "events": 21
   },
   {
    "id": "studioschool",
@@ -294,7 +294,7 @@
     "social"
    ],
    "url": "https://minibury.com/calendar/",
-   "events": 39
+   "events": 20
   },
   {
    "id": "ottercreek",
@@ -316,7 +316,7 @@
     "film"
    ],
    "url": "https://paramountvt.org/events-calendar/",
-   "events": 9
+   "events": 8
   },
   {
    "id": "photoplace",
@@ -337,7 +337,7 @@
     "social"
    ],
    "url": "https://redcloverale.com",
-   "events": 5
+   "events": 4
   },
   {
    "id": "ruthstone",
@@ -358,7 +358,7 @@
     "film"
    ],
    "url": "http://savoytheater.com/",
-   "events": 6
+   "events": 5
   },
   {
    "id": "silentfilm",
@@ -369,7 +369,7 @@
     "music"
    ],
    "url": "https://silentfilmlivemusic.blogspot.com/",
-   "events": 7
+   "events": 6
   },
   {
    "id": "standingtrees",
@@ -403,7 +403,7 @@
     "social"
    ],
    "url": "https://www.thechipmaninn.com/events",
-   "events": 1
+   "events": 0
   },
   {
    "id": "marquis",
@@ -413,7 +413,7 @@
     "film"
    ],
    "url": "http://www.middleburymarquis.com/",
-   "events": 9
+   "events": 5
   },
   {
    "id": "townhall",
@@ -425,7 +425,7 @@
     "music"
    ],
    "url": "https://app.arts-people.com/index.php?calendar=twnht",
-   "events": 7
+   "events": 6
   },
   {
    "id": "valleystage",
@@ -446,7 +446,7 @@
     "comedy"
    ],
    "url": "https://www.vermontcomedyclub.com",
-   "events": 24
+   "events": 23
   },
   {
    "id": "vermontpublic",
@@ -462,7 +462,7 @@
     "outdoors"
    ],
    "url": "https://www.vermontpublic.org/vermont-events-calendar",
-   "events": 50
+   "events": 30
   },
   {
    "id": "vtstate",
@@ -496,7 +496,7 @@
     "music"
    ],
    "url": "https://www.zenbarnvt.com/calendar/",
-   "events": 14
+   "events": 13
   }
  ]
 }
