@@ -47,9 +47,9 @@ button.tag{cursor:pointer}.tag.clear{background:none;color:var(--text);border:1p
 @media (max-width:900px){
 .fpanel{position:fixed;left:0;right:0;bottom:0;z-index:30;margin:0;border-radius:16px 16px 0 0;max-height:50vh;overflow-y:auto;padding:0 16px;box-shadow:0 -8px 28px rgba(0,0,0,.3)}
 .fpanel:not(.open){display:none}
-.fpanel.open{animation:fsl .2s ease-out}
+.fpanel.rise{animation:fsl .2s ease-out}
 .shd{display:block;position:sticky;top:0;background:var(--surface);padding-top:8px;z-index:1;touch-action:none;cursor:ns-resize}
-.fpanel.drag{animation:none;transition:none}
+.fpanel.drag{transition:none}
 .fpanel.open{display:flex;flex-direction:column}.fpanel>*{flex-shrink:0}.fpanel>.sbox{margin-top:auto}
 }
 .frow{display:grid;grid-template-columns:62px 1fr;gap:6px 10px;padding:10px 0;border-bottom:1px solid var(--line)}.frow:last-child{border-bottom:0}
@@ -269,8 +269,8 @@ items.push({t:home?(radius>0?'within '+radius+' mi of ':'near ')+home.label:'Any
 box.innerHTML='';
 items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='tag';b.textContent=it.s?it.t:it.t+' ×';b.setAttribute('aria-label',it.s?it.t+', change':'Remove filter '+it.t);
 b.addEventListener('click',function(){if(it.s)openSetting(it.s);else{it.f();syncUI();apply();}});box.appendChild(b);});
-{var c=document.createElement('button');c.type='button';c.className='tag clear';c.textContent='Clear all filters';c.disabled=!(F.when!=='any'||F.cats.length||F.q||F.venues.length||F.fav);
-c.addEventListener('click',function(){F.when='any';F.next=0;F.from='';F.to='';F.cats=[];F.venues=[];F.fav=false;F.q='';q.value='';syncUI();apply();});box.appendChild(c);}
+{var c=document.createElement('button');c.type='button';c.className='tag clear';c.textContent='Clear all filters';c.disabled=!(F.when!=='any'||F.cats.length||F.q||F.venues.length||F.fav||radius>0);
+c.addEventListener('click',function(){F.when='any';F.next=0;F.from='';F.to='';F.cats=[];F.venues=[];F.fav=false;F.q='';q.value='';radius=0;if(home){home.radius=0;jset(LS,home);}syncUI();render();});box.appendChild(c);}
 $('sum-kind').textContent=F.cats.length?F.cats.join(', '):'All events';$('sum-when').textContent=wl||span();$('sum-venue').textContent=F.venues.length?F.venues.join(' · '):'All venues';$('sum-where').textContent=home?'Near '+home.label+(radius>0?', '+radius+' mi':''):'Select Location';}
 /* Opens the filter panel at one section (or the search box), from the status line. */
 function openSetting(k){if(k==='search'){openPanel();q.focus();q.select();return;}
@@ -306,8 +306,9 @@ document.addEventListener('click',function(ev){var ce=document.documentElement.c
 var fp=$('fpanel'),ST=jget('events-ui')||{};ST.sec=ST.sec||{};delete ST.panel;
 function sv(){jset('events-ui',ST);}
 var MQ=window.matchMedia('(max-width:900px)'),fo=true;
-function fopen(o,keep){fo=o;var sh=MQ.matches;fp.classList.toggle('open',o);fp.hidden=sh?false:!o;$('fscrim').hidden=true;fsize();document.body.style.paddingBottom=(sh&&o)?fp.offsetHeight+'px':'';var b=$('flbtn');b.classList.toggle('on',o);b.setAttribute('aria-expanded',o?'true':'false');if(!sh&&!keep){ST.fopen=o;sv();}}
+function fopen(o,keep){var was=fp.classList.contains('open');fo=o;var sh=MQ.matches;fp.classList.toggle('open',o);if(!o)fp.classList.remove('rise');else if(!was&&sh)fp.classList.add('rise');fp.hidden=sh?false:!o;$('fscrim').hidden=true;fsize();document.body.style.paddingBottom=(sh&&o)?fp.offsetHeight+'px':'';var b=$('flbtn');b.classList.toggle('on',o);b.setAttribute('aria-expanded',o?'true':'false');if(!sh&&!keep){ST.fopen=o;sv();}}
 openPanel=function(){fopen(true);};
+fp.addEventListener('animationend',function(){fp.classList.remove('rise');});
 function fmin(){var a=fp.querySelector('.shd'),b=$('sbox');return (a?a.offsetHeight:40)+(b?b.offsetHeight:50)+6;}
 function fmax(){return Math.round(window.innerHeight*.85);}
 function fsize(){if(!MQ.matches||!ST.ph){fp.style.height='';if(!fp.classList.contains('lifted'))fp.style.maxHeight='';return;}if(!fp.classList.contains('lifted'))fp.style.maxHeight='85vh';fp.style.height=Math.max(fmin(),Math.min(fmax(),Math.round(ST.ph*window.innerHeight)))+'px';}
