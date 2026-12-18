@@ -6,316 +6,6 @@
  ],
  "events": [
   {
-   "time": "10:30 am - 11:00 am",
-   "title": "Toddler Story Hour",
-   "category": [
-    "children"
-   ],
-   "where": "Merrymac Farm Sanctuary, Charlotte",
-   "cost": "",
-   "source": "vermontpublic",
-   "link": "https://www.vermontpublic.org/vermont-events-calendar/event/toddler-story-hour-30-08-2026-08-07-47",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "desc": "Spend a beautiful morning at Merrymac with your toddler! Enjoy a farm-themed story and visit some of our resident animals. Held rain or shin",
-   "image": "https://npr.brightspotcdn.com/dims4/default/4e1236b/2147483647/strip/true/crop/2550x1339+0+981/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F21%2Fc5%2F63a11ab14dd1a8fa2ae97a0e7f35%2Fmmfs-toddler-story-hour.PNG",
-   "tickets": [
-    "https://www.merrymacfarmsanctuary.org/events"
-   ],
-   "town": "Charlotte",
-   "state": "VT",
-   "lat": 44.306,
-   "lon": -73.236,
-   "maps_q": "Merrymac Farm Sanctuary, Charlotte, VT"
-  },
-  {
-   "time": "12:15 pm",
-   "title": "Free Advent Thursday Noontime Concerts",
-   "category": [
-    "social"
-   ],
-   "where": "St. Stephen's Episcopal Church, Middlebury",
-   "cost": "Free",
-   "source": "addisonindependent",
-   "link": "https://www.addisonindependent.com/calendar/",
-   "link_kind": "calendar",
-   "dates": [
-    "2026-12-10",
-    "2026-12-17"
-   ],
-   "date": "2026-12-17",
-   "town": "Middlebury",
-   "state": "VT",
-   "lat": 44.002,
-   "lon": -73.119,
-   "maps_q": "St. Stephen's Episcopal Church, Middlebury, VT"
-  },
-  {
-   "time": "12:15 pm - 1:00 pm",
-   "title": "Christmas in the Air: A Community Singalong",
-   "category": [
-    "music"
-   ],
-   "where": "St. Stephen's Episcopal Church on the Green, Middlebury",
-   "cost": "",
-   "source": "vermontpublic",
-   "link": "https://www.vermontpublic.org/vermont-events-calendar/event/christmas-in-the-air-a-community-singalong-11-11-2026-17-09-56",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "desc": "Robert Ludwig, Director of Music at St. Stephen’s, will present Christmas in the Air – A Community Carol Sing of Favorite Sacred and Secular",
-   "town": "Middlebury",
-   "state": "VT",
-   "lat": 44.002,
-   "lon": -73.119,
-   "maps_q": "St. Stephen's Episcopal Church on the Green, Middlebury, VT"
-  },
-  {
-   "time": "4:00 pm - 10:00 pm",
-   "title": "Burlington Illuminated: Obelisk, Anemone, and Cluster",
-   "category": [
-    "art"
-   ],
-   "where": "City Hall Park, 30 Main Street, & The Harborvale, Burlington",
-   "cost": "",
-   "source": "burlingtoncityarts",
-   "link": "https://www.burlingtoncityarts.org/event/burlington-illuminated-obelisk-anemone-and-cluster",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "also": [
-    "vermontpublic"
-   ],
-   "image": "https://www.burlingtoncityarts.org/sites/default/files/styles/event_thumbnail/public/2026-11/16-9_obelisk_and_anemone.jpg?itok=8_feIrXo",
-   "desc": "Light installations, starting Dec 17, daily.",
-   "town": "Burlington",
-   "state": "VT",
-   "lat": 44.492,
-   "lon": -73.239,
-   "maps_q": "City Hall Park, 30 Main Street, & The Harborvale, Burlington, VT"
-  },
-  {
-   "time": "6-8 pm",
-   "title": "Sip ‘n’ Dip",
-   "category": [
-    "social"
-   ],
-   "where": "Chaffee Art Center, Rutland",
-   "cost": "",
-   "source": "chaffee",
-   "link": "https://www.chaffeeartcenter.org/sip-n-dip/",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "image": "https://www.chaffeeartcenter.org/wp-content/uploads/2026/10/unnamed-3-640x400.jpg",
-   "town": "Rutland",
-   "state": "VT",
-   "lat": 43.61,
-   "lon": -72.978,
-   "maps_q": "Chaffee Art Center, Rutland, VT"
-  },
-  {
-   "time": "6:00 pm",
-   "title": "Beginner Salsa Class & Party",
-   "category": [
-    "dance",
-    "classes"
-   ],
-   "where": "ZenBarn, Waterbury Center",
-   "cost": "",
-   "source": "zenbarn",
-   "link": "https://zenbarnvt.com/event/beginner-salsa-class-party-december-17-2026/",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "image": "https://zenbarnvt.com/wp-content/uploads/2026/12/Screenshot_2026-10-29_142146_edited-1024x512.jpg",
-   "desc": "Doors 6:00 PM, show 6:00 PM",
-   "town": "Waterbury",
-   "state": "VT",
-   "lat": 44.388,
-   "lon": -72.74,
-   "maps_q": "ZenBarn, Waterbury Center, VT"
-  },
-  {
-   "time": "6:30 pm (sold out), 8:30 pm (sold out)",
-   "title": "MALIK ELASSAL",
-   "category": [
-    "theater"
-   ],
-   "where": "Vermont Comedy Club, 101 Main St, Burlington",
-   "cost": "",
-   "source": "vtcomedy",
-   "link": "https://www-vermontcomedyclub-com.seatengine.com/events/145034",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "image": "https://files.seatengine.com/talent/headshots/photos/96455/full/data",
-   "desc": "NOTE : Please do NOT purchase tickets from a third party website! We have seen an uptick in scammers lately. Our website and Box Office are the ONLY places that sell legitimate tickets to our shows. GREAT IF YOU ENJOY... Emil Wakim, Mekki…",
-   "videos": [
-    "https://www.youtube.com/watch?v=Vy96iuq94Ko?si=AI88wVBIAY1tb6v1\\",
-    "https://www.youtube.com/watch?v=Vy96iuq94Ko?si=AI88wVBIAY1tb6v1"
-   ],
-   "town": "Burlington",
-   "state": "VT",
-   "lat": 44.492,
-   "lon": -73.239,
-   "maps_q": "Vermont Comedy Club, 101 Main St, Burlington"
-  },
-  {
-   "time": "7:00 pm",
-   "title": "Craft Night",
-   "category": [
-    "crafts"
-   ],
-   "where": "Randolph Campus Center, Randolph",
-   "cost": "",
-   "source": "vtstate",
-   "link": "https://events.vermontstate.edu/event/craft-night-8113",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "image": "https://localist-images.azureedge.net/photos/52021408350074/huge/e2a571c04d93e9e38dbdfe64129c001146e580a6.jpg",
-   "desc": "Come to the campus center for craft night! This time, we have Stuff a Plush! If you need a Christmas present for someone, stuff a plush for them!",
-   "town": "Randolph",
-   "state": "VT",
-   "lat": 43.922,
-   "lon": -72.611,
-   "maps_q": "Randolph Campus Center, Randolph, VT"
-  },
-  {
-   "time": "7:00 pm",
-   "title": "Choir of Clare College, Cambridge",
-   "category": [
-    "music"
-   ],
-   "where": "Catamount Arts Center, St. Johnsbury",
-   "cost": "",
-   "source": "catamount",
-   "link": "https://www.catamountarts.org/show/details/choir-of-clare-college-cambridge/",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "image": "https://www.catamountarts.org/wp-content/themes/vdw-custom-theme/images/show/ecd3151d-2427-4e0c-a75e-7d556a2b036a.jpg",
-   "desc": "Choir of Clare College, Cambridge -",
-   "tickets": [
-    "https://www.catamountarts.org/find-tickets?EventInstanceID=295401"
-   ],
-   "videos": [
-    "https://youtu.be/atc_0ERYlWs?si=RSX2DDwtdlulvMD6"
-   ],
-   "town": "St. Johnsbury",
-   "state": "VT",
-   "lat": 44.46,
-   "lon": -72.005,
-   "maps_q": "Catamount Arts Center, St. Johnsbury, VT"
-  },
-  {
-   "time": "7:00 pm",
-   "title": "Windborne Presents Music of Midwinter",
-   "category": [
-    "music"
-   ],
-   "where": "Chandler Center for the Arts, Randolph",
-   "cost": "Pay what you can $20-$40; students $10; 12 & under free",
-   "source": "chandler",
-   "link": "https://www.chandler-arts.org/cca-events/windborne-presents-music-of-midwinter",
-   "link_kind": "event",
-   "date": "2026-12-17",
-   "image": "https://static.wixstatic.com/media/f4efc9_a71a6d5d5ae240b18ec4b52823b994d7~mv2.jpg",
-   "desc": "Family-friendly holiday concert of midwinter songs from several traditions",
-   "tickets": [
-    "https://tickets.chandler-arts.org/events/chandlercenterforthearts/2335752"
-   ],
-   "town": "Randolph",
-   "state": "VT",
-   "lat": 43.922,
-   "lon": -72.611,
-   "maps_q": "Chandler Center for the Arts, Randolph, VT"
-  },
-  {
-   "time": "Fri 12/11 3:15, 6:00; Sat 12/12 12:30, 3:15, 6:00; Sun 12/13 2:30; Wed 12/16 6:00; Thu 12/17 1:30, 6:00 (last screening)",
-   "title": "Focker-in-Law",
-   "category": [
-    "film"
-   ],
-   "where": "Middlebury Marquis Theatre, 65 Main Street, Middlebury",
-   "cost": "",
-   "source": "marquis",
-   "link": "https://www.middleburymarquis.com/",
-   "link_kind": "calendar",
-   "dates": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "image": "https://images.squarespace-cdn.com/content/v1/542bf3ebe4b091f86ebeaa66/1796087402803-A7PTN8OWLD7EDVY87UM9/Focker-in-Law-Coming-Soon-Dec11.jpg",
-   "desc": "Premiere, one week only (PG-13, 105 min).",
-   "date": "2026-12-17",
-   "town": "Middlebury",
-   "state": "VT",
-   "lat": 44.002,
-   "lon": -73.119,
-   "maps_q": "Middlebury Marquis Theatre, 65 Main Street, Middlebury, VT"
-  },
-  {
-   "time": "Wed 12/9 2:00, 6:00; Thu 12/10 1:30, 5:30; Fri 12/11 1:30, 5:30; Sat 12/12 1:00, 5:30; Sun 12/13 1:45; Wed 12/16 2:00; Thu 12/17 1:00, 5:30 (closed Mon-Tue)",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "category": [
-    "film"
-   ],
-   "where": "Middlebury Marquis Theatre, 65 Main Street, Middlebury",
-   "cost": "",
-   "source": "marquis",
-   "link": "https://www.middleburymarquis.com/",
-   "link_kind": "calendar",
-   "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "desc": "PG-13, 158 min.",
-   "date": "2026-12-17",
-   "town": "Middlebury",
-   "state": "VT",
-   "lat": 44.002,
-   "lon": -73.119,
-   "maps_q": "Middlebury Marquis Theatre, 65 Main Street, Middlebury, VT"
-  },
-  {
-   "time": "Wed-Sat 7:00 pm; Sat 5:00 pm; Sun & Wed 1:30 pm",
-   "title": "Wicker",
-   "category": [
-    "film"
-   ],
-   "where": "Catamount Arts Center, St. Johnsbury",
-   "cost": "$9 adults, $6 members/students, $7 seniors; matinees $7/$4/$5",
-   "source": "catamount",
-   "link": "https://www.catamountarts.org/show/details/wicker/",
-   "link_kind": "event",
-   "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "image": "https://www.catamountarts.org/wp-content/themes/vdw-custom-theme/images/show/fd07f67c-28d1-4764-90b8-8b647142b22a.jpg",
-   "desc": "Olivia Colman, Alexander Skarsgård; adult fairy tale (R)",
-   "date": "2026-12-17",
-   "tickets": [
-    "https://www.catamountarts.org/find-tickets?EventInstanceID=314802"
-   ],
-   "videos": [
-    "https://youtu.be/JH25LjG7R7k?si=eyi2pM8kJ5ZZwded"
-   ],
-   "town": "St. Johnsbury",
-   "state": "VT",
-   "lat": 44.46,
-   "lon": -72.005,
-   "maps_q": "Catamount Arts Center, St. Johnsbury, VT"
-  },
-  {
    "time": "3:30 pm",
    "title": "After School Table Top Games",
    "category": [
@@ -1808,6 +1498,35 @@
    "maps_q": "Catamount Arts Center, St. Johnsbury, VT"
   },
   {
+   "time": "4:30 pm",
+   "title": "Hydro Fit Aqua Class",
+   "category": [
+    "classes"
+   ],
+   "where": "Johnson Shape Center, Johnson",
+   "cost": "Free",
+   "source": "vtstate",
+   "link": "https://events.vermontstate.edu/event/hydro-fit-aqua-class-26-27",
+   "link_kind": "event",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17",
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "image": "https://localist-images.azureedge.net/photos/54471044536862/huge/c86086641746c2c905d57a63e86db0afcba0b09e.jpg",
+   "desc": "Experience a dynamic water fitness class with distct blocks and patterns of movement to enhance your strength, cardio fitness and overall mood. This instructor-led class keeps things low impact on your joints while turning up the intensity…",
+   "date": "2026-12-24",
+   "tickets": [
+    "http://www.bookwhen.com/aquafitnessvermont"
+   ],
+   "town": "Johnson",
+   "state": "VT",
+   "lat": 44.648,
+   "lon": -72.689,
+   "maps_q": "Johnson Shape Center, Johnson, VT"
+  },
+  {
    "time": "5:00 pm",
    "title": "Xmas Eve Service",
    "category": [
@@ -2502,6 +2221,35 @@
    "lat": 44.46,
    "lon": -72.005,
    "maps_q": "Catamount Arts Center, St. Johnsbury, VT"
+  },
+  {
+   "time": "4:30 pm",
+   "title": "Hydro Fit Aqua Class",
+   "category": [
+    "classes"
+   ],
+   "where": "Johnson Shape Center, Johnson",
+   "cost": "Free",
+   "source": "vtstate",
+   "link": "https://events.vermontstate.edu/event/hydro-fit-aqua-class-26-27",
+   "link_kind": "event",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17",
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "image": "https://localist-images.azureedge.net/photos/54471044536862/huge/c86086641746c2c905d57a63e86db0afcba0b09e.jpg",
+   "desc": "Experience a dynamic water fitness class with distct blocks and patterns of movement to enhance your strength, cardio fitness and overall mood. This instructor-led class keeps things low impact on your joints while turning up the intensity…",
+   "date": "2026-12-31",
+   "tickets": [
+    "http://www.bookwhen.com/aquafitnessvermont"
+   ],
+   "town": "Johnson",
+   "state": "VT",
+   "lat": 44.648,
+   "lon": -72.689,
+   "maps_q": "Johnson Shape Center, Johnson, VT"
   },
   {
    "time": "4:30 pm",
@@ -6096,30 +5844,6 @@
    "lat": 44.002,
    "lon": -73.119,
    "maps_q": "MSS Court Street, Middlebury, VT"
-  },
-  {
-   "title": "Hydro Fit Aqua Class",
-   "category": [
-    "classes"
-   ],
-   "where": "Johnson Shape Center, Johnson",
-   "cost": "Free",
-   "source": "vtstate",
-   "link": "https://events.vermontstate.edu/event/hydro-fit-aqua-class-26-27",
-   "link_kind": "event",
-   "image": "https://localist-images.azureedge.net/photos/54471044536862/huge/c86086641746c2c905d57a63e86db0afcba0b09e.jpg",
-   "desc": "Experience a dynamic water fitness class with distct blocks and patterns of movement to enhance your strength, cardio fitness and overall mood. This instructor-led class keeps things low impact on your joints while turning up the intensity…",
-   "date": "",
-   "rec": "weekly",
-   "when": "Thursdays 4:30 pm, through Dec 31",
-   "tickets": [
-    "http://www.bookwhen.com/aquafitnessvermont"
-   ],
-   "town": "Johnson",
-   "state": "VT",
-   "lat": 44.648,
-   "lon": -72.689,
-   "maps_q": "Johnson Shape Center, Johnson, VT"
   },
   {
    "title": "Intro to Charcoal: Shading and Sketching (Winter Session 1)",

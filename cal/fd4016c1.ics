@@ -20,15 +20,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f327562f@events
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T210000
-SUMMARY:Windborne Presents Music of Midwinter
-LOCATION:Chandler Center for the Arts\, Randolph\, VT
-DESCRIPTION:End time not listed.\nMore information: https://www.chandler-
- arts.org/cca-events/windborne-presents-music-of-midwinter
-URL:https://www.chandler-arts.org/cca-events/windborne-presents-music-of-
- midwinter
+UID:fd4016c1@events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T183000
+SUMMARY:Hydro Fit Aqua Class
+LOCATION:Johnson Shape Center\, Johnson\, VT
+DESCRIPTION:End time not listed.\nMore information: https://events.vermon
+ tstate.edu/event/hydro-fit-aqua-class-26-27
+URL:https://events.vermontstate.edu/event/hydro-fit-aqua-class-26-27
 END:VEVENT
 END:VCALENDAR

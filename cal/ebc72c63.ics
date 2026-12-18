@@ -20,14 +20,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d6f6d8a3@events
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/New_York:20261217T121500
-DTEND;TZID=America/New_York:20261217T141500
-SUMMARY:Free Advent Thursday Noontime Concerts
-LOCATION:St. Stephen's Episcopal Church\, Middlebury\, VT
-DESCRIPTION:End time not listed.\nMore information: https://www.addisonin
- dependent.com/calendar/
-URL:https://www.addisonindependent.com/calendar/
+UID:ebc72c63@events
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T183000
+SUMMARY:Hydro Fit Aqua Class
+LOCATION:Johnson Shape Center\, Johnson\, VT
+DESCRIPTION:End time not listed.\nMore information: https://events.vermon
+ tstate.edu/event/hydro-fit-aqua-class-26-27
+URL:https://events.vermontstate.edu/event/hydro-fit-aqua-class-26-27
 END:VEVENT
 END:VCALENDAR
